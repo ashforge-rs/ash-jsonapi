@@ -74,7 +74,7 @@ streaming = ["http", "dep:futures-core"]
 validation = ["dep:ash-jsonschema"]
 
 [dependencies]
-ash-domain = { version = "0.1", optional = true }
+ash-domain = { version = "0.2", optional = true }
 ash-log = { version = "0.1", optional = true }
 ash-jsonschema = { version = "0.1", optional = true }
 
